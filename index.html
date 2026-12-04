@@ -1,0 +1,2232 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>анти ии qwen академия | методические рекомендации по обществознанию</title>
+  <meta name="description" content="Бесплатный социальный офлайн-проект. Методические рекомендации по обществознанию для учителей по преподаванию учебного предмета в образовательных организациях с высокой долей обучающихся с рисками учебной неуспешности. Таблицы, схемы, примеры заданий ЕГЭ, алгоритмы, работа с текстом, понятиями, статистикой, эссе. Белый фон, чёрные буквы, работает без интернета.">
+
+  <!-- favicon.ico должен лежать рядом с index.html -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" href="favicon.ico">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #000000;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #000000;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      text-decoration: none;
+      border-bottom: 2px solid #000000;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid #000000;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: #000000;
+      color: #ffffff;
+      padding: 10px 14px;
+      border-radius: 0 0 10px 0;
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #ffffff;
+      border-bottom: 2px solid #000000;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .logo-wrap {
+      width: 46px;
+      height: 46px;
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+
+    .brand-logo,
+    .brand-logo-fallback {
+      width: 46px;
+      height: 46px;
+      display: block;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .brand-logo-fallback {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo {
+      display: none;
+    }
+
+    .logo-wrap.img-error .brand-logo-fallback {
+      display: block;
+    }
+
+    .brand strong {
+      display: block;
+      font-size: 16px;
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+    }
+
+    .brand small {
+      display: block;
+      color: #000000;
+      font-size: 12px;
+      line-height: 1.35;
+      margin-top: 2px;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      max-width: 900px;
+    }
+
+    nav a {
+      color: #000000;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 13px;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 2px;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      border-bottom-color: #000000;
+      text-decoration: none;
+    }
+
+    main {
+      padding-bottom: 40px;
+    }
+
+    section {
+      padding: 28px 0;
+      scroll-margin-top: 110px;
+    }
+
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 14px;
+      line-height: 1.15;
+      border-bottom: 2px solid #000000;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-size: 20px;
+      margin: 20px 0 10px;
+      line-height: 1.25;
+    }
+
+    h4 {
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      background: #ffffff;
+      font-size: 13px;
+      font-weight: 850;
+      line-height: 1.2;
+    }
+
+    .lead {
+      color: #000000;
+      max-width: 72ch;
+      font-size: 16px;
+    }
+
+    .note {
+      color: #000000;
+      font-size: 13px;
+      margin-top: 10px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 12px 16px;
+      border-radius: 14px;
+      font-weight: 850;
+      cursor: pointer;
+      text-decoration: none;
+      font-size: 15px;
+      transition: transform 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      text-decoration: none;
+      border-bottom: 3px solid #000000;
+    }
+
+    .btn.small {
+      padding: 9px 12px;
+      font-size: 14px;
+      border-radius: 12px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      padding: 42px 0 24px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid #000000;
+      border-radius: 22px;
+      padding: 22px;
+      background: #ffffff;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .metric {
+      border: 1px solid #000000;
+      border-radius: 16px;
+      padding: 14px;
+      background: #ffffff;
+      min-height: 78px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: #000000;
+      font-size: 12px;
+      font-weight: 750;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #000000;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 850;
+      margin-bottom: 10px;
+      background: #ffffff;
+    }
+
+    .callout {
+      border: 1px solid #000000;
+      border-left: 6px solid #000000;
+      padding: 14px 16px;
+      margin: 14px 0;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0;
+      font-size: 0.95rem;
+      break-inside: auto;
+    }
+
+    caption {
+      text-align: left;
+      font-weight: 900;
+      padding-bottom: 8px;
+    }
+
+    th,
+    td {
+      border: 1px solid #000000;
+      padding: 9px 10px;
+      vertical-align: top;
+      text-align: left;
+    }
+
+    th {
+      background: #ffffff;
+      font-weight: 900;
+    }
+
+    tr {
+      break-inside: avoid;
+    }
+
+    .algorithm {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .algorithm li {
+      position: relative;
+      padding-left: 44px;
+      margin-bottom: 0;
+      break-inside: avoid;
+    }
+
+    .algorithm li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      background: #ffffff;
+    }
+
+    .checklist {
+      list-style: none;
+      padding-left: 0;
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .checklist li {
+      position: relative;
+      border: 1px solid #000000;
+      border-radius: 14px;
+      padding: 12px 14px 12px 42px;
+      background: #ffffff;
+      margin-bottom: 0;
+      break-inside: avoid;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checklist li::before {
+      content: "☐";
+      position: absolute;
+      left: 12px;
+      top: 11px;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .checklist li.done {
+      border-width: 3px;
+      padding: 11px 13px 11px 41px;
+      font-weight: 850;
+    }
+
+    .checklist li.done::before {
+      content: "☒";
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .scheme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .scheme-card {
+      border: 1px solid #000000;
+      border-radius: 18px;
+      padding: 18px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .scheme-card h3 {
+      margin-top: 0;
+      font-size: 18px;
+    }
+
+    .scheme-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 1px solid #000000;
+      border-radius: 12px;
+      background: #ffffff;
+      margin: 10px 0;
+    }
+
+    .scheme-svg rect {
+      fill: #ffffff;
+      stroke: #000000;
+      stroke-width: 2;
+    }
+
+    .scheme-svg line,
+    .scheme-svg path {
+      stroke: #000000;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .scheme-svg polygon {
+      fill: #000000;
+    }
+
+    .scheme-svg text {
+      fill: #000000;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .scheme-svg .small {
+      font-size: 11px;
+    }
+
+    .support-card {
+      border: 2px solid #000000;
+      border-radius: 24px;
+      padding: 24px;
+      background: #ffffff;
+      break-inside: avoid;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .phone {
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px dashed #000000;
+      color: #000000;
+      white-space: nowrap;
+    }
+
+    .phone:hover {
+      border-bottom-style: solid;
+      text-decoration: none;
+    }
+
+    .inline-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+
+    footer {
+      padding: 28px 0 46px;
+      color: #000000;
+      text-align: center;
+      border-top: 2px solid #000000;
+      margin-top: 24px;
+      font-size: 14px;
+    }
+
+    #toastRegion {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      z-index: 1000;
+      display: grid;
+      gap: 10px;
+      max-width: min(380px, calc(100vw - 32px));
+    }
+
+    .toast {
+      padding: 12px 14px;
+      border: 2px solid #000000;
+      border-radius: 14px;
+      background: #ffffff;
+      font-weight: 850;
+    }
+
+    .toast.error {
+      background: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      nav {
+        gap: 8px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      header,
+      nav,
+      .actions,
+      .btn,
+      button,
+      #toastRegion,
+      .skip-link {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 12pt;
+      }
+
+      .container {
+        width: 100%;
+      }
+
+      section {
+        padding: 12px 0;
+      }
+
+      .panel,
+      .card,
+      .scheme-card,
+      .support-card,
+      .callout {
+        background: #ffffff;
+        break-inside: avoid;
+      }
+
+      .table-wrap {
+        overflow: visible;
+      }
+
+      .checklist li.done {
+        background: #ffffff;
+      }
+
+      table {
+        font-size: 10.5pt;
+      }
+
+      a[href^="http"]::after,
+      a[href^="tel"]::after {
+        content: " (" attr(href) ")";
+        font-size: 90%;
+        color: #000000;
+      }
+
+      .support-card {
+        border: 1px solid #000000;
+      }
+
+      .phone {
+        border-bottom: 1px solid #000000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">перейти к содержимому</a>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="logo-wrap">
+          <img
+            class="brand-logo"
+            src="favicon.ico"
+            alt="логотип анти ии qwen академия"
+            onerror="this.parentElement.classList.add('img-error')"
+          >
+          <svg class="brand-logo-fallback" viewBox="0 0 64 64" role="img" aria-label="запасной логотип анти ии qwen академия">
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#000000"></rect>
+            <circle cx="30" cy="30" r="16" fill="none" stroke="#ffffff" stroke-width="5"></circle>
+            <path d="M40 40 L52 52" stroke="#ffffff" stroke-width="6" stroke-linecap="round"></path>
+          </svg>
+        </span>
+
+        <div>
+          <strong>анти ии qwen академия</strong>
+          <small>методические рекомендации по обществознанию • 2027</small>
+        </div>
+      </div>
+
+      <nav aria-label="основная навигация">
+        <a href="#why">зачем</a>
+        <a href="#diagnostics">диагностика</a>
+        <a href="#problems">проблемы</a>
+        <a href="#program">программа</a>
+        <a href="#representations">представления</a>
+        <a href="#concepts">понятия</a>
+        <a href="#economics">экономика</a>
+        <a href="#law">право</a>
+        <a href="#tasks">задания</a>
+        <a href="#algorithms">алгоритмы</a>
+        <a href="#differentiation">дифференциация</a>
+        <a href="#essay">эссе</a>
+        <a href="#methods">методика</a>
+        <a href="#assessment">оценивание</a>
+        <a href="#errors">ошибки</a>
+        <a href="#checklist">чек-лист</a>
+        <a href="#about">о проекте</a>
+        <a href="#support">поддержать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" id="top">
+      <div>
+        <span class="badge">бесплатный социальный офлайн-проект</span>
+        <h1>методические рекомендации по обществознанию</h1>
+        <p class="lead">
+          Для учителей по преподаванию учебного предмета в образовательных организациях
+          с высокой долей обучающихся с рисками учебной неуспешности.
+        </p>
+        <p class="lead">
+          Материал помогает учителю выявить причины трудностей, систематизировать ключевые
+          понятия, отработать таблицы, схемы, алгоритмы выполнения заданий, развить
+          читательские и коммуникативные навыки, выстроить подготовку к экзамену
+          без механического прорешивания вариантов. Особое внимание уделяется экономике,
+          праву, работе со статистикой и структуре эссе.
+        </p>
+
+        <div class="actions">
+          <button class="btn" type="button" onclick="window.print()">печать / pdf</button>
+          <a class="btn" href="#diagnostics">таблицы диагностики</a>
+          <a class="btn" href="#algorithms">алгоритмы заданий</a>
+          <a class="btn" href="#differentiation">дифференциация помощи</a>
+          <a class="btn" href="#checklist">чек-лист учителя</a>
+          <a class="btn" href="#support">поддержать проект</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="краткая информация о документе">
+        <h3>быстрые ориентиры</h3>
+        <div class="metrics">
+          <div class="metric">
+            <strong>18</strong>
+            <span>разделов</span>
+          </div>
+          <div class="metric">
+            <strong>16</strong>
+            <span>таблиц</span>
+          </div>
+          <div class="metric">
+            <strong>20+</strong>
+            <span>примеров заданий</span>
+          </div>
+          <div class="metric">
+            <strong>0</strong>
+            <span>сбора данных</span>
+          </div>
+        </div>
+
+        <p class="note">
+          Основа: анализ типичных проблем подготовки участников ЕГЭ по обществознанию,
+          методические рекомендации О.А. Котовой, Т.Е. Лисковой, 2020 г.,
+          открытые банковские материалы ФИПИ.
+        </p>
+        <p class="note">
+          Перед публичным использованием сверяйте нумерацию, формат и критерии
+          экзаменационных заданий с актуальной спецификацией текущего года.
+        </p>
+      </aside>
+    </section>
+
+    <section id="why">
+      <h2>1. зачем нужен проект</h2>
+      <p>
+        Частой причиной учебной неуспешности обучающихся является слабая сформированность
+        метапредметных умений и/или существенные пробелы в базовой предметной подготовке.
+      </p>
+      <p>
+        Обществознание требует одновременного владения понятийным аппаратом, умениями
+        читать и анализировать текстовую, статистическую, графическую информацию,
+        формулировать развернутые высказывания, вести диалог, приводить аргументы.
+      </p>
+      <p>
+        Слабоуспевающий ученик часто не «не хочет учиться», а не понимает, как связаны
+        понятие, социальный факт, таблица, схема и вывод. Проект помогает учителю выстроить
+        адресную работу: диагностировать дефицит, скорректировать программу, ввести опорные
+        таблицы и алгоритмы, сформировать устойчивый способ действия.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> по итогам диагностики складывается содержательная
+          картина проблем в обучении каждого класса, которая берётся за основу адресной
+          корректировки методики работы учителя и образовательных программ.
+        </p>
+        <p>
+          <strong>Ключевой вопрос учителя:</strong> не только «Какой ответ?»,
+          но и <strong>«Как ты это узнал: по понятию, таблице, схеме, графику или тексту?»</strong>
+        </p>
+      </div>
+    </section>
+
+    <section id="diagnostics">
+      <h2>2. диагностика рисков учебной неуспешности</h2>
+      <p>
+        Перед корректировкой методики важно понять, какая именно проблема преобладает
+        в классе или у конкретного ученика.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 1. карта диагностики по обществознанию</caption>
+          <thead>
+            <tr>
+              <th>признак проблемы</th>
+              <th>что проверять</th>
+              <th>первый шаг учителя</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Слабые читательские навыки и работа с информацией</td>
+              <td>
+                Умение понять условие, выделить ключевые слова, вопрос, таблицу, схему,
+                график, фрагмент текста.
+              </td>
+              <td>
+                Учить выписывать ключевые слова, пересказывать условие своими словами,
+                находить ответ в таблице или схеме.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабая самоорганизация и самокоррекция</td>
+              <td>
+                Умение планировать ответ, проверять полноту, замечать противоречие,
+                исправлять ошибку без подсказки.
+              </td>
+              <td>
+                Вводить алгоритм: понял вопрос → выбрал понятие → привёл доказательство →
+                проверил полноту → сформулировал ответ.
+              </td>
+            </tr>
+            <tr>
+              <td>Пробелы в понятийном аппарате</td>
+              <td>
+                Ключевые понятия разделов «Человек и общество», «Экономика», «Социальные
+                отношения», «Политика», «Право».
+              </td>
+              <td>
+                Использовать опорные таблицы понятий, карточки «термин — признак — пример»,
+                сравнительные таблицы объектов.
+              </td>
+            </tr>
+            <tr>
+              <td>Неумение устанавливать связь теории и факта</td>
+              <td>
+                Объяснение: как теоретическое положение применяется к конкретному
+                социальному факту или ситуации.
+              </td>
+              <td>
+                Тренировать схему: понятие → признак → пример → вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>Слабые навыки работы со статистикой</td>
+              <td>
+                Чтение таблиц, диаграмм, графиков, понимание процентов, долей,
+                сравнение показателей.
+              </td>
+              <td>
+                Начинать с простых таблиц и диаграмм, алгоритма: заголовок → легенда →
+                данные → сравнение → вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>Ошибки в экономических моделях</td>
+              <td>
+                Путаница между спросом и предложением, неверное толкование сдвигов кривых,
+                ошибки в определении равновесной цены.
+              </td>
+              <td>
+                Отработать отдельный алгоритм чтения графика D/S (см. раздел «Экономика»).
+              </td>
+            </tr>
+            <tr>
+              <td>Массовые одинаковые пробелы в классе</td>
+              <td>
+                Одни и те же ошибки в понятиях, заданиях на соответствие, работе с текстом,
+                статистикой, эссе.
+              </td>
+              <td>
+                Корректировать рабочую программу: включать компенсирующее повторение,
+                индивидуальные и групповые задания.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="problems">
+      <h2>3. типичные проблемы по обществознанию</h2>
+      <p>
+        Анализ подготовки обучающихся, балансирующих на грани минимального балла, показывает,
+        что трудности связаны не только с отдельными темами, но и с общим непониманием
+        социальных связей, понятийного языка и логики заданий.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">понятия</span>
+          <h3>фрагментарные знания</h3>
+          <p>
+            Обучающиеся распознают отдельные определения и признаки, но знания несистемны,
+            нет «приращения» знаний о ключевых социальных объектах.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">чтение</span>
+          <h3>смысловое чтение</h3>
+          <p>
+            Слабо сформированы навыки смыслового чтения и анализа текстовой,
+            условно-графической и аудиовизуальной информации.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">речь</span>
+          <h3>коммуникативные умения</h3>
+          <p>
+            Обучающиеся не способны формулировать развернутые высказывания, вести диалог,
+            приводить аргументы, задавать вопросы по существу.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">экономика</span>
+          <h3>спрос и предложение</h3>
+          <p>
+            Основное затруднение — непонимание разницы между факторами спроса
+            и факторами предложения, ошибки при чтении графиков.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">статистика</span>
+          <h3>таблицы и диаграммы</h3>
+          <p>
+            Ошибки при чтении легенды, сравнении показателей, понимании процентов
+            и долей, формулировке вывода.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="tag">эссе</span>
+          <h3>развернутое высказывание</h3>
+          <p>
+            Трудности с формулировкой основной идеи, аргументацией, подбором примеров
+            из разных источников.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="program">
+      <h2>4. корректировка образовательной программы</h2>
+      <p>
+        Если в классе высокая доля обучающихся с рисками учебной неуспешности, обычная
+        уроковая последовательность может быть недостаточной. Программа должна быть
+        адаптирована под реальный уровень подготовки учащихся.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 2. ориентиры по корректировке программы</caption>
+          <thead>
+            <tr>
+              <th>направление</th>
+              <th>что делать</th>
+              <th>зачем</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Диагностика и реалистичные цели</td>
+              <td>
+                Проводить диагностику в начале 10 класса и перед каждым тематическим блоком.
+                Определять, что освоено хотя бы на уровне распознавания, а что не освоено.
+              </td>
+              <td>
+                Позволяет сформировать реалистичную индивидуальную траекторию.
+              </td>
+            </tr>
+            <tr>
+              <td>Освоение ключевых понятий</td>
+              <td>
+                Сосредоточиться на базовых понятиях разделов «Экономика», «Политика», «Право».
+                Использовать карточки, таблицы, схемы.
+              </td>
+              <td>
+                Без понятийного аппарата невозможно выполнить большинство заданий.
+              </td>
+            </tr>
+            <tr>
+              <td>Практико-ориентированный контекст</td>
+              <td>
+                Использовать актуальную социальную информацию, факты общественной жизни,
+                личный социальный опыт обучающихся.
+              </td>
+              <td>
+                Повышает мотивацию и связывает теорию с жизнью.
+              </td>
+            </tr>
+            <tr>
+              <td>Развитие метапредметных умений</td>
+              <td>
+                Тренировать смысловое чтение, анализ таблиц и диаграмм, формулирование
+                развернутых высказываний.
+              </td>
+              <td>
+                Эти умения востребованы во всех заданиях экзамена.
+              </td>
+            </tr>
+            <tr>
+              <td>Отказ от подмены курса тестами</td>
+              <td>
+                Не сводить подготовку к прорешиванию вариантов. Использовать тематические
+                наборы, работу с текстом, таблицами, схемами.
+              </td>
+              <td>
+                Формирует понимание обществознания, а не навык угадывания.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> подготовка к экзамену не должна подменять обучение
+          обществознанию. Иначе учащиеся учатся выбирать ответ, но не умеют объяснять
+          социальные явления, работать с таблицами, формулировать развернутые высказывания
+          и приводить аргументы.
+        </p>
+      </div>
+    </section>
+
+    <section id="representations">
+      <h2>5. формы представления социальной информации</h2>
+      <p>
+        Для обществознания особенно важно умение переводить условие между несколькими формами
+        представления информации. Слабый ученик часто теряет задачу не в знании понятия,
+        а в переходе: текст → схема, таблица → вывод, график → факт, процесс → результат.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 3. формы представления и учебные действия</caption>
+          <thead>
+            <tr>
+              <th>форма</th>
+              <th>примеры</th>
+              <th>что должен уметь ученик</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>словесная</td>
+              <td>
+                Текст учебника, условие задания, описание социального объекта, процесса, явления.
+              </td>
+              <td>
+                Понять условие, выделить объект, признак, процесс, вопрос, пересказать
+                своими словами.
+              </td>
+            </tr>
+            <tr>
+              <td>табличная</td>
+              <td>
+                Сравнительные таблицы, статистические данные, результаты опросов.
+              </td>
+              <td>
+                Найти нужную строку и столбец, сравнить показатели, сделать вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>графическая</td>
+              <td>
+                Диаграммы, графики спроса и предложения, схемы структуры общества,
+                политической системы.
+              </td>
+              <td>
+                Сопоставить график с условием, определить тенденцию, найти значение.
+              </td>
+            </tr>
+            <tr>
+              <td>символическая</td>
+              <td>
+                Понятия, термины, определения, формулы, обозначения.
+              </td>
+              <td>
+                Расшифровать понятие, записать определение, использовать в контексте.
+              </td>
+            </tr>
+            <tr>
+              <td>модельная</td>
+              <td>
+                Модель социальной ситуации, политического процесса, экономического явления.
+              </td>
+              <td>
+                Понимать, что модель упрощает объект, но сохраняет существенные связи.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="scheme-grid">
+        <article class="scheme-card">
+          <h3>схема: работа с понятием</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 170" role="img" aria-label="схема работы с понятием">
+            <rect x="20" y="55" width="120" height="60"></rect>
+            <text x="80" y="80" text-anchor="middle">термин</text>
+            <text x="80" y="98" text-anchor="middle" class="small">название</text>
+
+            <line x1="140" y1="85" x2="175" y2="85"></line>
+            <polygon points="175,85 165,80 165,90"></polygon>
+
+            <rect x="180" y="55" width="120" height="60"></rect>
+            <text x="240" y="80" text-anchor="middle">признаки</text>
+            <text x="240" y="98" text-anchor="middle" class="small">существенные</text>
+
+            <line x1="300" y1="85" x2="335" y2="85"></line>
+            <polygon points="335,85 325,80 325,90"></polygon>
+
+            <rect x="340" y="55" width="120" height="60"></rect>
+            <text x="400" y="80" text-anchor="middle">пример</text>
+            <text x="400" y="98" text-anchor="middle" class="small">социальный факт</text>
+
+            <line x1="460" y1="85" x2="495" y2="85"></line>
+            <polygon points="495,85 485,80 485,90"></polygon>
+
+            <rect x="500" y="55" width="120" height="60"></rect>
+            <text x="560" y="80" text-anchor="middle">связи</text>
+            <text x="560" y="98" text-anchor="middle" class="small">с другими понятиями</text>
+
+            <line x1="620" y1="85" x2="655" y2="85"></line>
+            <polygon points="655,85 645,80 645,90"></polygon>
+
+            <rect x="660" y="55" width="80" height="60"></rect>
+            <text x="700" y="80" text-anchor="middle">вывод</text>
+            <text x="700" y="98" text-anchor="middle" class="small">применение</text>
+          </svg>
+        </article>
+
+        <article class="scheme-card">
+          <h3>схема: работа с таблицей или диаграммой</h3>
+          <svg class="scheme-svg" viewBox="0 0 760 190" role="img" aria-label="алгоритм работы с таблицей или диаграммой">
+            <rect x="20" y="65" width="120" height="60"></rect>
+            <text x="80" y="90" text-anchor="middle">заголовок</text>
+            <text x="80" y="108" text-anchor="middle" class="small">о чём данные</text>
+
+            <line x1="140" y1="95" x2="175" y2="95"></line>
+            <polygon points="175,95 165,90 165,100"></polygon>
+
+            <rect x="180" y="65" width="120" height="60"></rect>
+            <text x="240" y="90" text-anchor="middle">легенда</text>
+            <text x="240" y="108" text-anchor="middle" class="small">что означает</text>
+
+            <line x1="300" y1="95" x2="335" y2="95"></line>
+            <polygon points="335,95 325,90 325,100"></polygon>
+
+            <rect x="340" y="65" width="120" height="60"></rect>
+            <text x="400" y="90" text-anchor="middle">данные</text>
+            <text x="400" y="108" text-anchor="middle" class="small">числа и доли</text>
+
+            <line x1="460" y1="95" x2="495" y2="95"></line>
+            <polygon points="495,95 485,90 485,100"></polygon>
+
+            <rect x="500" y="65" width="120" height="60"></rect>
+            <text x="560" y="90" text-anchor="middle">сравнение</text>
+            <text x="560" y="108" text-anchor="middle" class="small">больше / меньше</text>
+
+            <line x1="620" y1="95" x2="655" y2="95"></line>
+            <polygon points="655,95 645,90 645,100"></polygon>
+
+            <rect x="660" y="65" width="80" height="60"></rect>
+            <text x="700" y="90" text-anchor="middle">вывод</text>
+            <text x="700" y="108" text-anchor="middle" class="small">ответ</text>
+          </svg>
+        </article>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Методический акцент:</strong> слабый ученик часто «видит» таблицу или график,
+          но не понимает их как модель. Нужно регулярно спрашивать:
+          «Что отложено по осям?», «Что означает легенда?», «Какая тенденция?», «Какой вывод?».
+        </p>
+      </div>
+    </section>
+
+    <section id="concepts">
+      <h2>6. формирование обществоведческих понятий</h2>
+      <p>
+        Формирование обществоведческих понятий — сложный и длительный процесс. Начальный этап
+        связан с чувственно-конкретным восприятием социальных объектов, затем происходит
+        обобщение, выделение существенных признаков, установление связей.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 4. ключевые содержательные элементы для слабо подготовленных учеников</caption>
+          <thead>
+            <tr>
+              <th>раздел</th>
+              <th>содержательные элементы</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Человек и общество</td>
+              <td>
+                Природное и общественное в человеке; индивид, индивидуальность, личность;
+                потребности; социализация; социальный статус и роль; деятельность;
+                познание; общество как система; социальные институты; типы обществ;
+                глобализация; культура и её формы; наука, образование, религия, искусство, мораль.
+              </td>
+            </tr>
+            <tr>
+              <td>Экономика</td>
+              <td>
+                Экономика и экономическая наука; факторы производства; экономические системы;
+                спрос и предложение; конкуренция; издержки и прибыль; роль государства;
+                налоги; государственный бюджет; инфляция; безработица; банки; ценные бумаги;
+                ВВП; экономический рост.
+              </td>
+            </tr>
+            <tr>
+              <td>Социальные отношения</td>
+              <td>
+                Социальные группы; этносы; молодёжь; социальная стратификация; социальная
+                мобильность; социальный конфликт; семья и брак; социальный контроль;
+                социальные нормы; санкции; отклоняющееся поведение.
+              </td>
+            </tr>
+            <tr>
+              <td>Политика</td>
+              <td>
+                Политическая система; государство и его признаки; функции государства;
+                формы правления; формы государственного устройства; политические режимы;
+                политический процесс; политическое участие; избирательные системы;
+                политические партии; политическая элита; политическое лидерство.
+              </td>
+            </tr>
+            <tr>
+              <td>Конституция РФ</td>
+              <td>
+                Понятие конституции; юридические свойства; основы конституционного строя;
+                гражданство; права и свободы; обязанности; субъекты РФ; федеративное
+                устройство; разделение полномочий; Президент РФ; Федеральное Собрание;
+                Правительство РФ; судебная власть.
+              </td>
+            </tr>
+            <tr>
+              <td>Право</td>
+              <td>
+                Понятие права; отличие от других социальных норм; система права; отрасли
+                российского права; субъекты гражданского права; правоспособность и
+                дееспособность; организационно-правовые формы; имущественные и неимущественные
+                права; брак; права и обязанности супругов; налогоплательщик; трудовые
+                отношения; трудовой договор; юридическая ответственность; гражданский
+                и уголовный процесс; правоохранительные органы.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>этапы формирования понятия</h3>
+      <ol class="algorithm">
+        <li>Чувственно-конкретное восприятие социальных объектов и связей.</li>
+        <li>Сравнительный анализ характеристик единичных социальных объектов.</li>
+        <li>Выявление общих признаков и специфических черт.</li>
+        <li>Выделение существенных признаков класса объектов.</li>
+        <li>Определение понятия через род и видовые признаки.</li>
+        <li>Закрепление существенных признаков в системе упражнений.</li>
+        <li>Установление связей с другими понятиями.</li>
+        <li>Решение задач учебного характера на оперирование понятием.</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> при работе с понятиями используйте задания на распознавание
+          понятия по существенным признакам, различение и употребление понятия в контексте,
+          выявление существенных признаков, отделение существенных признаков от несущественных,
+          различение сходных понятий.
+        </p>
+      </div>
+    </section>
+
+    <section id="economics">
+      <h2>7. специфика работы с экономической линией</h2>
+      <p>
+        Раздел «Экономика» вызывает наибольшие трудности у слабоуспевающих из-за необходимости
+        понимать абстрактные модели (рынок, равновесие, инфляция) и применять их к реальным
+        ситуациям. Ключевая проблема — путаница между движением вдоль кривой (изменение цены)
+        и сдвигом самой кривой (изменение неценовых факторов).
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 5. факторы изменения спроса и предложения</caption>
+          <thead>
+            <tr>
+              <th>характеристика</th>
+              <th>спрос (D)</th>
+              <th>предложение (S)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ценовой фактор</td>
+              <td>
+                Изменение цены товара → движение вдоль кривой D.
+              </td>
+              <td>
+                Изменение цены товара → движение вдоль кривой S.
+              </td>
+            </tr>
+            <tr>
+              <td>Неценовые факторы</td>
+              <td>
+                Доходы потребителей, вкусы, цена товаров-заменителей/комплементов, ожидания.
+                → Сдвиг всей кривой D.
+              </td>
+              <td>
+                Цены ресурсов, технологии, налоги/субсидии, количество продавцов, ожидания.
+                → Сдвиг всей кривой S.
+              </td>
+            </tr>
+            <tr>
+              <td>Типичная ошибка ученика</td>
+              <td>
+                Думает, что рост дохода сдвигает кривую предложения.
+              </td>
+              <td>
+                Думает, что падение цены сырья сдвигает кривую спроса.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>алгоритм чтения графика спроса и предложения</h3>
+      <ol class="algorithm">
+        <li><strong>Идентификация кривых:</strong> N (Downward) — Спрос, U (Upward) — Предложение. Или запомните: D идет вниз слева направо, S идет вверх слева направо.</li>
+        <li><strong>Точка равновесия (E):</strong> Пересечение D и S. Это рыночная цена (Pe) и объем (Qe).</li>
+        <li><strong>Анализ изменения:</strong>
+          <ul>
+            <li>Если меняется <em>цена самого товара</em> — мы движемся ПО кривой.</li>
+            <li>Если меняются <em>другие факторы</em> (доход, вкус, налог) — кривая СДВИГАЕТСЯ.</li>
+          </ul>
+        </li>
+        <li><strong>Определение эффекта сдвига:</strong>
+          <ul>
+            <li>Сдвиг D вправо → Рост Pe и Qe.</li>
+            <li>Сдвиг D влево → Снижение Pe и Qe.</li>
+            <li>Сдвиг S вправо → Снижение Pe, Рост Qe.</li>
+            <li>Сдвиг S влево → Рост Pe, Снижение Qe.</li>
+          </ul>
+        </li>
+        <li><strong>Проверка:</strong> Соответствует ли мой вывод условиям задачи?</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Пример для урока:</strong> «Подорожание кофе (товар-комплемент) приведет...»
+          Ученик должен ответить: «Снизится спрос на сахар (сдвиг D сахара влево), так как они используются вместе».
+          Не «вырастет предложение сахара».
+        </p>
+      </div>
+    </section>
+
+    <section id="law">
+      <h2>8. работа с правовым материалом и первоисточниками</h2>
+      <p>
+        Задания раздела «Право» требуют точности. Ошибки в определении вида ответственности,
+        субъектов права или процедуры судопроизводства ведут к потере баллов. Учителю важно
+        опираться на структуру законодательства, а не на зубрёжку статей.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 6. ориентир по первоисточникам для слабоуспевающих</caption>
+          <thead>
+            <tr>
+              <th>документ</th>
+              <th>на что обращать внимание</th>
+              <th>типичные ловушки в заданиях</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Конституция РФ</td>
+              <td>
+                Главы 1 (Основы строя), 2 (Права и свободы), 7 (Судебная власть).
+                Разграничение ведения РФ и субъектов.
+              </td>
+              <td>
+                Смешение прав человека и гражданина; путаница в полномочиях Президента и Правительства.
+              </td>
+            </tr>
+            <tr>
+              <td>Гражданский кодекс (ГК РФ)</td>
+              <td>
+                Дееспособность (возрастные пороги: 14, 18 лет). Виды сделок.
+                Право собственности.
+              </td>
+              <td>
+                Ошибки в определении возраста заключения брака или трудоустройства.
+              </td>
+            </tr>
+            <tr>
+              <td>Уголовный кодекс (УК РФ)</td>
+              <td>
+                Возраст наступления ответственности (16 лет, исключение 14 лет за тяжкие преступления).
+                Виды наказаний.
+              </td>
+              <td>
+                Смешение административного проступка и уголовного преступления.
+              </td>
+            </tr>
+            <tr>
+              <td>КоАП РФ</td>
+              <td>
+                Административные правонарушения (штрафы, предупреждение).
+              </td>
+              <td>
+                Назначение лишения свободы за административное правонарушение.
+              </td>
+            </tr>
+            <tr>
+              <td>Трудовой кодекс (ТК РФ)</td>
+              <td>
+                Права несовершеннолетних работников, отпуск, увольнение.
+              </td>
+              <td>
+                Нарушение гарантий при увольнении беременной женщины или подростка.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> не требуйте заучивать номера статей. Требуйте понимания
+          <em>сути</em> нормы: кто субъект, какое действие запрещено/разрешено, какое последствие.
+          Используйте кейсы: «15-летний Петя разбил окно мячом. Какая это ответственность?»
+        </p>
+      </div>
+    </section>
+
+    <section id="tasks">
+      <h2>9. типы заданий и примеры</h2>
+      <p>
+        В экзаменационной работе представлены задания различных форматов: на соответствие,
+        на выбор верных суждений, на анализ текста, на работу со статистикой, на составление
+        плана, на написание эссе.
+      </p>
+
+      <h3>задание на заполнение пропуска в таблице</h3>
+      <div class="callout">
+        <p><strong>Пример 1.</strong> Запишите слово, пропущенное в таблице.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Задачи правоохранительных органов Российской Федерации</caption>
+            <thead>
+              <tr><th>ПРАВООХРАНИТЕЛЬНЫЕ ОРГАНЫ</th><th>ЗАДАЧИ</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Полиция</td><td>Охрана законности и общественного порядка, пресечение и предупреждение преступлений и др.</td></tr>
+              <tr><td>...</td><td>Надзор и контроль за соблюдением законности всеми участниками общественной жизни</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Правильный ответ:</strong> прокуратура.</p>
+      </div>
+
+      <h3>задание на выбор верных суждений</h3>
+      <div class="callout">
+        <p><strong>Пример 3.</strong> Выберите верные суждения о человеке и запишите цифры, под которыми они указаны.</p>
+        <p>1) Потребность — это нужда человека в том, что составляет необходимое условие его существования.</p>
+        <p>2) Только человек способен сознательно преобразовывать окружающую действительность, создавать необходимые ему блага и ценности.</p>
+        <p>3) Деятельность — это специфический способ существования человека.</p>
+        <p>4) Духовная природа человека проявляется в анатомо-физиологических чертах, строении различных систем и органов, инстинктах и рефлексах.</p>
+        <p>5) К естественным (биологическим) потребностям человека относят потребности в познании окружающего мира, достижении гармонии и красоты, религиозной вере, художественном творчестве и т.п.</p>
+        <p><strong>Правильный ответ:</strong> 123.</p>
+      </div>
+
+      <h3>задание-задача</h3>
+      <div class="callout">
+        <p><strong>Пример 5.</strong> В государстве Z существует наследственная передача королевской власти. Регулярно на альтернативной основе происходят выборы в парламент, выполняющий законодательные функции. В стране представлен широкий спектр политических идеологий, права и свободы граждан гарантированы законом. Государство Z включает в себя территориальные единицы, не обладающие политической самостоятельностью.</p>
+        <p>Найдите в приведённом ниже списке характеристики формы государства Z и запишите цифры, под которыми они указаны.</p>
+        <p>1) конституционная монархия</p>
+        <p>2) президентская республика</p>
+        <p>3) федеративное государство</p>
+        <p>4) демократическое государство</p>
+        <p>5) абсолютная монархия</p>
+        <p>6) унитарное государство</p>
+        <p><strong>Правильный ответ:</strong> 146.</p>
+      </div>
+
+      <h3>задание на анализ статистической информации</h3>
+      <div class="callout">
+        <p><strong>Пример 14.</strong> В стране Z проводился социологический опрос работающих совершеннолетних граждан. Юношам и девушкам задавали вопрос: «Зачем Вы работаете, какова Ваша трудовая мотивация?».</p>
+        <p>Полученные результаты (в % от числа опрошенных) представлены в графическом виде.</p>
+        <p><strong>Задание:</strong> выявите сходство и различие в ответах двух групп респондентов и объясните каждое из них.</p>
+        <p><strong>Алгоритм:</strong> проанализировать вопрос → прочитать легенду → соотнести с столбцами → установить, сколько выбрали каждый вариант → выявить сходство и различие → объяснить.</p>
+      </div>
+    </section>
+
+    <section id="algorithms">
+      <h2>10. алгоритмы выполнения заданий</h2>
+      <p>
+        Для слабоуспевающих обучающихся особенно важно иметь четкий алгоритм действий.
+        Ниже представлены ключевые алгоритмы для основных типов заданий.
+      </p>
+
+      <h3>алгоритм работы с таблицей или диаграммой</h3>
+      <ol class="algorithm">
+        <li>Проанализировать вопрос, на который предлагалось ответить.</li>
+        <li>Прочитать легенду диаграммы, соотнести её с соответствующими столбцами.</li>
+        <li>Установить, сколько опрошенных выбрали каждый вариант ответа.</li>
+        <li>В случае необходимости записать соответствующее число рядом с каждой позицией легенды.</li>
+        <li>Выявить сходство и различие в ответах групп респондентов.</li>
+        <li>Объяснить каждое из выявленных сходств и различий.</li>
+        <li>Сформулировать результаты опроса.</li>
+      </ol>
+
+      <h3>алгоритм работы с заданием на соответствие</h3>
+      <ol class="algorithm">
+        <li>Внимательно прочитать условие задания.</li>
+        <li>Уяснить вопрос (требование).</li>
+        <li>Установить, к какой области содержания относится вопрос.</li>
+        <li>Припомнить соответствующую информацию из курса.</li>
+        <li>Проанализировать все предложенные варианты ответа.</li>
+        <li>Выбрать верные ответы.</li>
+        <li>Убедиться в их правильности.</li>
+      </ol>
+
+      <h3>алгоритм решения задачи на форму государства</h3>
+      <ol class="algorithm">
+        <li>Внимательно ознакомиться с условием задачи и запомнить вопрос.</li>
+        <li>Мысленно или графически соединить позиции, относящиеся к одному элементу формы государства.</li>
+        <li>Соотнести вопросы задачи с её условием:
+          <ul>
+            <li>детально проанализировать условие;</li>
+            <li>определить, к какому элементу формы государства относится каждый фрагмент;</li>
+            <li>соотнести информацию с вариантами ответов;</li>
+            <li>отметить правильные ответы.</li>
+          </ul>
+        </li>
+        <li>Убедиться в правильности ответа: нет ли данных, противоречащих решению.</li>
+      </ol>
+
+      <h3>алгоритм работы с заданием на поиск обобщающего понятия</h3>
+      <ol class="algorithm">
+        <li>Прочитать весь ряд понятий.</li>
+        <li>Определить, к какой области знаний относится каждое понятие.</li>
+        <li>Найти понятие, которое является более общим по отношению к остальным.</li>
+        <li>Проверить: являются ли остальные понятия видовыми по отношению к найденному.</li>
+        <li>Записать обобщающее понятие.</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> при выполнении заданий на соответствие важно следить
+          за тем, чтобы ответ был записан в правильной последовательности, особенно если
+          порядок записи цифр имеет принципиальное значение.
+        </p>
+      </div>
+    </section>
+
+    <section id="differentiation">
+      <h2>11. дифференциация помощи на уроке</h2>
+      <p>
+        Для слабоуспевающих обучающихся критически важна не столько сложность задания,
+        сколько мера помощи учителя. Дифференциация позволяет каждому ученику двигаться
+        в своей зоне ближайшего развития.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 7. уровни дифференциации помощи</caption>
+          <thead>
+            <tr>
+              <th>уровень поддержки</th>
+              <th>действие учителя</th>
+              <th>пример применения</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Максимальная помощь</td>
+              <td>
+                Учитель выполняет задание вместе с учеником, комментируя каждый шаг,
+                давая готовые формулировки или начало фразы.
+              </td>
+              <td>
+                Заполнение пропусков в таблице «виды деятельности»: учитель говорит
+                «Производство — это создание...», ученик заканчивает «...материальных благ».
+              </td>
+            </tr>
+            <tr>
+              <td>Частичная помощь</td>
+              <td>
+                Учитель дает подсказку: ключевое слово, вопрос-наводку, ссылку на параграф
+                или схему.
+              </td>
+              <td>
+                Вопрос: «Кто осуществляет надзор за законностью?» Подсказка: «Орган,
+                который не судит, но проверяет других». Ответ: Прокуратура.
+              </td>
+            </tr>
+            <tr>
+              <td>Самостоятельная работа</td>
+              <td>
+                Ученик выполняет задание сам, используя опорные карточки, алгоритмы
+                или прошлые примеры.
+              </td>
+              <td>
+                Решение задачи на соответствие «признак — понятие» с использованием
+                личной карточки «термин — определение — пример».
+              </td>
+            </tr>
+            <tr>
+              <td>Творческое применение</td>
+              <td>
+                Ученик применяет знание в новой нестандартной ситуации, приводит свои
+                примеры, аргументирует позицию.
+              </td>
+              <td>
+                Мини-эссе: «Докажите, что инфляция выгодна для должников, но вредна для вкладчиков».
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Принцип:</strong> постепенно снижайте уровень помощи. Сегодня ученик
+          решает задачу с подсказкой, завтра — самостоятельно, послезавтра — объясняет решение соседу.
+        </p>
+      </div>
+    </section>
+
+    <section id="essay">
+      <h2>12. мини-сочинение (эссе)</h2>
+      <p>
+        Мини-сочинение имеет творческий характер и дает возможность выпускнику проявить
+        аналитические умения и коммуникативную компетенцию. Выполнение не подразумевает
+        использования шаблонов.
+      </p>
+
+      <h3>структура эссе</h3>
+      <ol class="algorithm">
+        <li>Корректная формулировка одной или нескольких основных идей затронутой автором темы.</li>
+        <li>Раскрытие сформулированной идеи путем логически связанных между собой
+          последовательных и непротиворечивых рассуждений с использованием ключевых понятий,
+          теоретических положений.</li>
+        <li>Подтверждение примерами высказанных идей, теоретических положений, выводов.</li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>Важно:</strong> формулировка задания и критерии оценивания не требуют
+          пересказа биографий авторов высказываний, а также раскрытия предмета и объекта
+          исследования выбранной науки.
+        </p>
+      </div>
+
+      <h3>рекомендации по подготовке эссе</h3>
+      <ul>
+        <li>Сформулируйте одну или несколько основных идей затронутой автором темы.</li>
+        <li>Укажите ключевые понятия, теоретические положения, которые будете использовать.</li>
+        <li>Приведите развернутые примеры из истории, современной общественной жизни,
+          личного социального опыта.</li>
+        <li>Сформулируйте свое отношение к позиции автора (если высказывание имеет
+          дискуссионный характер) и аргументируйте его.</li>
+      </ul>
+
+      <div class="callout">
+        <p>
+          <strong>Совет:</strong> слабо успевающему ученику трудно быстро выйти на связанные
+          рассуждения. Однако при систематической работе по развитию речи он может научиться
+          корректно формулировать основную идею и подбирать уместные примеры.
+        </p>
+      </div>
+    </section>
+
+    <section id="methods">
+      <h2>13. методика организации учебной деятельности</h2>
+      <p>
+        Как работать с обучающимися со слабой обществоведческой подготовкой, чтобы
+        компенсировать наиболее значимые дефициты? Обратим внимание на следующие аспекты.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 8. ключевые аспекты работы</caption>
+          <thead>
+            <tr>
+              <th>аспект</th>
+              <th>что делать</th>
+              <th>зачем</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Диагностика и реалистичные цели</td>
+              <td>
+                Проводить качественную диагностику, определять круг проблем конкретных
+                обучающихся, формировать реалистичную индивидуальную траекторию.
+              </td>
+              <td>
+                Принцип обучения всех всему содержанию курса для данной группы
+                абсолютно неэффективен.
+              </td>
+            </tr>
+            <tr>
+              <td>Освоение ключевых понятий</td>
+              <td>
+                Сосредоточиться на базовых понятиях, использовать карточки, таблицы,
+                схемы, упражнения на распознавание и различение.
+              </td>
+              <td>
+                Без понятийного аппарата невозможно выполнить большинство заданий.
+              </td>
+            </tr>
+            <tr>
+              <td>Практико-ориентированный контекст</td>
+              <td>
+                Использовать актуальную социальную информацию, факты общественной жизни,
+                личный социальный опыт обучающихся.
+              </td>
+              <td>
+                Повышает мотивацию и связывает теорию с жизнью.
+              </td>
+            </tr>
+            <tr>
+              <td>Развитие метапредметных умений</td>
+              <td>
+                Тренировать смысловое чтение, анализ таблиц и диаграмм, формулирование
+                развернутых высказываний, аргументацию.
+              </td>
+              <td>
+                Эти умения востребованы во всех заданиях экзамена.
+              </td>
+            </tr>
+            <tr>
+              <td>Работа с текстом учебника</td>
+              <td>
+                Читать отдельные фрагменты параграфа, формулировать основные идеи,
+                отвечать на вопросы, составлять сложный план.
+              </td>
+              <td>
+                Развивает навыки смыслового чтения и критического мышления.
+              </td>
+            </tr>
+            <tr>
+              <td>Использование статистики</td>
+              <td>
+                Привлекать статистическую информацию при изучении каждой темы,
+                отрабатывать алгоритмы анализа таблиц, диаграмм, графиков.
+              </td>
+              <td>
+                Формирует умение работать с информацией, представленной в разных формах.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Главный принцип:</strong> активная познавательная деятельность самого ученика,
+          рефлексия его личного социального опыта, имеющиеся у ученика социально-гуманитарные
+          знания.
+        </p>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <h2>14. формирующее оценивание</h2>
+      <p>
+        Формирующее оценивание — это оценивание для обучения. Оно помогает учителю и ученику
+        понять, насколько успешно идёт сам учебный процесс, а не только зафиксировать
+        итоговый результат.
+      </p>
+
+      <h3>принципы</h3>
+      <ul>
+        <li>Оценивание ученика относительно его самого, а не относительно других.</li>
+        <li>Проверка развития навыков, а не приписывание способностей.</li>
+        <li>Быстрая и оперативная обратная связь.</li>
+        <li>Поиск лучших учебных достижений, а не только типичных ошибок.</li>
+        <li>Открытость и понятность критериев.</li>
+        <li>Регулярность: оценивание встроено в урок, а не только в контрольную работу.</li>
+        <li>Участие ученика в самооценке и взаимопроверке.</li>
+      </ul>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 9. виды оценивания на уроках обществознания</caption>
+          <thead>
+            <tr>
+              <th>вид</th>
+              <th>когда проводится</th>
+              <th>цель</th>
+              <th>инструменты</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>предварительное</td>
+              <td>в начале года или перед новой темой.</td>
+              <td>
+                выяснить уровень готовности, обнаружить пробелы в понятиях, чтении,
+                работе с таблицами.
+              </td>
+              <td>
+                мини-диагностика, устная проверка, таблица «знаю / не знаю», простая схема.
+              </td>
+            </tr>
+            <tr>
+              <td>текущее</td>
+              <td>в процессе обучения.</td>
+              <td>
+                констатировать достижения, корректировать способ действия, развивать самоконтроль.
+              </td>
+              <td>
+                карточки с алгоритмом, взаимопроверка таблиц, анализ ошибки, самооценка ответа.
+              </td>
+            </tr>
+            <tr>
+              <td>промежуточное</td>
+              <td>после большой темы или блока.</td>
+              <td>
+                проверить соответствие результата требованиям и довести до нужного уровня.
+              </td>
+              <td>
+                опорная схема, тематическая работа, мини-проект, защита решения задачи.
+              </td>
+            </tr>
+            <tr>
+              <td>итоговое</td>
+              <td>после изучения курса или его части.</td>
+              <td>
+                зафиксировать уровень освоения знаний и умений.
+              </td>
+              <td>
+                комбинированная проверочная работа, разбор типичных ошибок, тест с комментарием.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <p>
+          <strong>Работа над ошибками</strong> должна быть не наказанием, а материалом для роста:
+          ученик определяет тип ошибки, находит правило или понятие, записывает верное решение,
+          приводит свой пример.
+        </p>
+      </div>
+    </section>
+
+    <section id="errors">
+      <h2>15. типичные ошибки и как их предотвращать</h2>
+      <p>
+        Системная работа с типичными ошибками помогает учителю не просто исправить конкретную
+        задачу, а сформировать у ученика устойчивый способ действия.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption>таблица 10. типичные ошибки по обществознанию</caption>
+          <thead>
+            <tr>
+              <th>ошибка</th>
+              <th>как проявляется</th>
+              <th>что делать учителю</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>смешение понятий</td>
+              <td>
+                ученик применяет признаки одного понятия к другому: индивид и личность,
+                спрос и предложение, государство и страна.
+              </td>
+              <td>
+                использовать сравнительные таблицы и карточки «термин — признак — пример».
+              </td>
+            </tr>
+            <tr>
+              <td>непонимание вопроса</td>
+              <td>
+                ученик отвечает не на заданный вопрос, путает данные и искомую величину.
+              </td>
+              <td>
+                вводить пересказ условия, выписывание вопроса, ключевых слов.
+              </td>
+            </tr>
+            <tr>
+              <td>ошибки в работе с таблицей</td>
+              <td>
+                смотрит на отдельную клетку, не сопоставляет строки и столбцы,
+                не читает легенду.
+              </td>
+              <td>
+                вводить алгоритм: заголовок → легенда → данные → сравнение → вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>ошибки в работе с графиком</td>
+              <td>
+                путает спрос и предложение, не понимает направления сдвига,
+                не соотносит фактор с изменением.
+              </td>
+              <td>
+                тренировать алгоритм: определить, о чём речь → направление изменения →
+                фактор → проверка.
+              </td>
+            </tr>
+            <tr>
+              <td>неполный ответ</td>
+              <td>
+                ученик приводит один пример там, где требуется несколько обоснований.
+              </td>
+              <td>
+                требовать план ответа: тезис, доказательство, пример, вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>заучивание без понимания</td>
+              <td>
+                ученик повторяет текст, но не может применить знание в новой ситуации.
+              </td>
+              <td>
+                давать изменённые задачи, требовать объяснение своими словами.
+              </td>
+            </tr>
+            <tr>
+              <td>ошибки в эссе</td>
+              <td>
+                отсутствие структуры, пересказ вместо анализа, однотипные примеры.
+              </td>
+              <td>
+                отрабатывать структуру: идея → рассуждение → пример → вывод.
+              </td>
+            </tr>
+            <tr>
+              <td>юридическая безграмотность</td>
+              <td>
+                смешение видов ответственности, незнание возрастных границ дееспособности.
+              </td>
+              <td>
+                использовать кейсы из ГК, УК, КоАП, ТК РФ, опираться на структуру закона.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="checklist">
+      <h2>16. чек-лист учителя обществознания</h2>
+      <p>
+        Используйте этот список для планирования работы с классом, где высокая доля обучающихся
+        рискует не преодолеть минимальный порог. Пункты можно отмечать прямо на странице.
+        Отметки не сохраняются после перезагрузки.
+      </p>
+
+      <ul class="checklist" id="teacherChecklist">
+        <li role="checkbox" aria-checked="false" tabindex="0">проведена диагностика: чтение условия, понятия, таблицы, графики, эссе, самоконтроль.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">определены 3–5 ключевых дефицитов класса.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">скорректирована рабочая программа при массовых пробелах.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовлены тематические наборы заданий из открытого банка ФИПИ.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">на уроках используется вопрос «Как ты это узнал: по понятию, таблице, схеме или тексту?».</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют переводить текст в таблицу, схему, модель или вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается связь: понятие → признак → пример → вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">есть системная работа с ключевыми понятиями разделов.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют читать таблицы, диаграммы и графики по алгоритму.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается различение факторов спроса и факторов предложения.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">разбираются алгоритмы выполнения заданий на соответствие.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики умеют находить обобщающее понятие и «лишние» понятия.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">отрабатывается структура эссе: идея → рассуждение → пример → вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используются «подводящие» упражнения и задания ОГЭ для слабоуспевающих.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">тестовые задания сопровождаются комментарием с привлечением теории.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">ученики проверяют единицы измерения и реалистичность ответа.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">развёрнутый ответ оформляется по схеме: тезис → доказательство → пример → вывод.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется дифференциация помощи (максимум/частичная/самостоятельно).</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">проводится работа с первоисточниками (Конституция, кодексы).</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">используется формирующее оценивание с быстрой обратной связью.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">подготовка к экзамену не подменяет обучение обществознанию как предмету.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">учитель регулярно фиксирует мини-успехи ученика, а не только ошибки.</li>
+        <li role="checkbox" aria-checked="false" tabindex="0">есть практика работы с реальными сюжетами: СМИ, соцсети, личный опыт, события общественной жизни.</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>17. о проекте</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>статус проекта</h3>
+          <p>
+            Независимый бесплатный социальный офлайн-ресурс для учителей обществознания,
+            методистов, классных руководителей, тьюторов и педагогических наставников.
+          </p>
+          <p>
+            Проект не является официальным ресурсом органа образования и не заменяет
+            профессиональную переподготовку или повышение квалификации.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>методика</h3>
+          <p>
+            Материал построен на идее адресной работы с учебными рисками: сначала диагностика,
+            затем корректировка программы, затем системный урок и формирующее оценивание.
+          </p>
+          <p>
+            Особое внимание уделяется понятийному аппарату, работе с текстом, таблицами,
+            диаграммами, алгоритмам выполнения заданий и развитию речи.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>актуальность</h3>
+          <p>
+            Основой служат методические рекомендации по анализу типичных ошибок участников ЕГЭ
+            по обществознанию. Формат экзаменационных заданий может изменяться, поэтому
+            перед практическим использованием нужно сверять нумерацию заданий и критерии
+            с действующей спецификацией.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>офлайн-формат</h3>
+          <p>
+            Страница работает без интернета, не собирает персональные данные, не содержит рекламы
+            и может быть сохранена на компьютер, флеш-накопитель или распечатана в PDF.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support">
+      <h2>18. поддержать проект</h2>
+      <div class="support-card">
+        <p>
+          Приложение бесплатное, без рекламы и без сбора персональных данных.
+        </p>
+
+        <p>
+          Проект входит в экосистему независимых офлайн-инструментов ANTI-AI SHIELD.
+          Поддержка добровольная и не влияет на доступ к материалам.
+        </p>
+
+        <div class="inline-control">
+          <span><strong>телефон для перевода:</strong></span>
+          <a class="phone" href="tel:+79202275676">+7 920 227-56-76</a>
+          <button class="btn small" type="button" data-action="copy-phone">копировать номер</button>
+        </div>
+
+        <p>
+          Если вы не можете поддержать деньгами, вы всё равно помогаете проекту:
+          сообщайте об ошибках, предлагайте улучшения и переводите материалы.
+        </p>
+
+        <p>
+          <strong>экосистема проектов:</strong>
+          <a href="https://ancf-hue.github.io/" target="_blank" rel="noopener noreferrer">ANTI-AI SHIELD</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      анти ии qwen академия • бесплатный html-проект • методические рекомендации по обществознанию • 2027
+    </div>
+  </footer>
+
+  <div id="toastRegion" aria-live="polite" aria-atomic="false"></div>
+
+  <script>
+    "use strict";
+
+    const PHONE_TEXT = "+7 920 227-56-76";
+
+    function showToast(message, type = "success") {
+      const region = document.getElementById("toastRegion");
+      if (!region) return;
+
+      const toast = document.createElement("div");
+      toast.className = "toast" + (type === "error" ? " error" : "");
+      toast.textContent = message;
+      region.appendChild(toast);
+
+      setTimeout(() => {
+        toast.remove();
+      }, 3200);
+    }
+
+    function fallbackCopy(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+
+      try {
+        const ok = document.execCommand("copy");
+        if (ok) {
+          showToast("номер скопирован в буфер обмена.");
+        } else {
+          showToast("не удалось скопировать. номер: " + text, "error");
+        }
+      } catch (error) {
+        showToast("не удалось скопировать. номер: " + text, "error");
+      }
+
+      textarea.remove();
+    }
+
+    async function copyPhone() {
+      const textToCopy = PHONE_TEXT;
+
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(textToCopy);
+          showToast("номер скопирован в буфер обмена.");
+          return;
+        } catch (error) {
+          fallbackCopy(textToCopy);
+          return;
+        }
+      }
+
+      fallbackCopy(textToCopy);
+    }
+
+    function toggleChecklistItem(item) {
+      const isDone = item.classList.toggle("done");
+      item.setAttribute("aria-checked", isDone ? "true" : "false");
+    }
+
+    document.addEventListener("click", (event) => {
+      const copyButton = event.target.closest("[data-action='copy-phone']");
+      if (copyButton) {
+        event.preventDefault();
+        copyPhone();
+        return;
+      }
+
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (checklistItem) {
+        toggleChecklistItem(checklistItem);
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      const checklistItem = event.target.closest(".checklist li[role='checkbox']");
+      if (!checklistItem) return;
+
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        toggleChecklistItem(checklistItem);
+      }
+    });
+  </script>
+</body>
+</html>
